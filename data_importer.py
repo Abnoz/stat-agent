@@ -1,3 +1,4 @@
+import utils.http_session
 import pandas as pd
 import numpy as np
 import os
